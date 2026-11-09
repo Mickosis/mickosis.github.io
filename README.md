@@ -11,23 +11,26 @@ This repo maintains itself. Coding agents edit one YAML file. A CI pipeline refr
 
 | | |
 |---|---|
-| Commits of mine across 17 repos | **1,740** |
-| Commits in the last 90 days | **1,750** |
+| Commits of mine across 18 repos | **1,743** |
+| Commits in the last 90 days | **1,753** |
 | Repos built with coding agents | **4** |
 
 | Project | Stack | My commits | Last 90 days | Agent-built |
 |---|---|---:|---:|:---:|
+| [Insta Sync for Mac](https://github.com/Mickosis/insta_sync_mac) | Swift, Shell | 3 | 3 |  |
+| [MKTMXXNG](https://github.com/Mickosis/mktmxxng) | TypeScript, CSS | 22 | 22 |  |
+| [IG Carousel Splitter](https://github.com/Mickosis/ig-carousel) | HTML | 2 | 2 |  |
 | [Pokémon Modern Emerald](https://github.com/Mickosis/Modern_Emerald) | C, Assembly | 92 | 92 | yes |
 | [lrn2play](https://github.com/Mickosis/lrn2play) | AutoIt | 18 | 0 |  |
 | [Shopify Shopper](https://github.com/Mickosis/shopifyshopper) | Python | 16 | 0 |  |
 | [Playwright framework (JavaScript)](https://github.com/Mickosis/JSPlaywrightFramework) | JavaScript | 1 | 0 |  |
 | [Selenium framework (Python)](https://github.com/Mickosis/PythonSelFramework) | Python, CSS | 3 | 0 |  |
-| AI-assisted drum MIDI plugin *(private)* | C++ | 190 | 190 | yes |
-| Online game server platform *(private)* | C, Python | 1,215 | 1,356 | yes |
-| Game client anti-cheat *(private)* | C | 85 | 85 | yes |
+| AI-assisted drum MIDI plugin *(private)* | C++, Python | 190 | 190 | yes |
+| Online game server platform *(private)* | C, C++ | 1,215 | 1,356 | yes |
+| Game client anti-cheat *(private)* | C, Shell | 85 | 85 | yes |
 | Privacy-first follower audit *(private)* | HTML, JavaScript | 10 | 3 |  |
 
-<sub>Updated 2026-11-02 by the weekly workflow.</sub>
+<sub>Updated 2026-11-09 by the weekly workflow.</sub>
 <!-- generated:end -->
 
 ## How it works
