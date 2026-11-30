@@ -12,7 +12,7 @@ This repo maintains itself. Coding agents edit one YAML file. A CI pipeline refr
 | | |
 |---|---|
 | Commits of mine across 19 repos | **1,744** |
-| Commits in the last 90 days | **1,500** |
+| Commits in the last 90 days | **1,102** |
 | Repos built with coding agents | **4** |
 
 | Project | Stack | My commits | Last 90 days | Agent-built |
@@ -25,12 +25,12 @@ This repo maintains itself. Coding agents edit one YAML file. A CI pipeline refr
 | [Shopify Shopper](https://github.com/Mickosis/shopifyshopper) | Python | 16 | 0 |  |
 | [Playwright framework (JavaScript)](https://github.com/Mickosis/JSPlaywrightFramework) | JavaScript | 1 | 0 |  |
 | [Selenium framework (Python)](https://github.com/Mickosis/PythonSelFramework) | Python, CSS | 3 | 0 |  |
-| AI-assisted drum MIDI plugin *(private)* | C++, Python | 190 | 190 | yes |
-| Online game server platform *(private)* | C, C++ | 1,215 | 1,167 | yes |
+| AI-assisted drum MIDI plugin *(private)* | C++, Python | 190 | 178 | yes |
+| Online game server platform *(private)* | C, C++ | 1,215 | 781 | yes |
 | Game client anti-cheat *(private)* | C, Shell | 85 | 85 | yes |
 | Privacy-first follower audit *(private)* | HTML, JavaScript | 10 | 3 |  |
 
-<sub>Updated 2026-11-23 by the weekly workflow.</sub>
+<sub>Updated 2026-11-30 by the weekly workflow.</sub>
 <!-- generated:end -->
 
 ## How it works
