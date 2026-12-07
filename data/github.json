@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T06:14:19.755Z",
+  "generatedAt": "2026-12-07T06:17:00.583Z",
   "owner": "Mickosis",
   "totals": {
     "repos": 19,
     "activeRepos90d": 9,
     "myCommits": 1744,
-    "commits90d": 1102,
+    "commits90d": 718,
     "agentRepos": 4,
     "stars": 17
   },
@@ -14,7 +14,6 @@
     "commitContributions": 38,
     "privateContributions": 1826,
     "weekly": [
-      0,
       0,
       0,
       0,
@@ -65,6 +64,7 @@
       6,
       0,
       2,
+      0,
       0,
       0
     ]
@@ -141,8 +141,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
@@ -217,8 +217,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -293,9 +293,9 @@
         0,
         0,
         0,
-        0,
         13,
         9,
+        0,
         0,
         0,
         0,
@@ -367,8 +367,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -397,7 +397,7 @@
       "firstCommitAt": "2024-05-16T16:56:44Z",
       "commits": 869,
       "myCommits": 92,
-      "commits90d": 27,
+      "commits90d": 19,
       "mergedPRs": 11,
       "releases": 18,
       "languages": {
@@ -411,7 +411,6 @@
         "Shell": 935
       },
       "weekly": [
-        0,
         0,
         0,
         0,
@@ -452,6 +451,7 @@
         4,
         0,
         14,
+        0,
         0,
         0,
         0,
@@ -1256,7 +1256,7 @@
       "firstCommitAt": "2004-11-04T23:25:09Z",
       "commits": 23163,
       "myCommits": 1215,
-      "commits90d": 781,
+      "commits90d": 421,
       "mergedPRs": 0,
       "releases": 20,
       "languages": {
@@ -1310,7 +1310,6 @@
         0,
         0,
         0,
-        0,
         82,
         220,
         355,
@@ -1321,6 +1320,7 @@
         21,
         2,
         5,
+        0,
         0,
         0,
         0,
@@ -1345,7 +1345,7 @@
       "firstCommitAt": "2026-09-05T11:50:51Z",
       "commits": 85,
       "myCommits": 85,
-      "commits90d": 85,
+      "commits90d": 81,
       "mergedPRs": 0,
       "releases": 0,
       "languages": {
@@ -1355,7 +1355,6 @@
         "CMake": 20075
       },
       "weekly": [
-        0,
         0,
         0,
         0,
@@ -1406,6 +1405,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "agentContract": true,
@@ -1425,7 +1425,7 @@
       "firstCommitAt": "2026-08-31T12:03:39Z",
       "commits": 190,
       "myCommits": 190,
-      "commits90d": 178,
+      "commits90d": 166,
       "mergedPRs": 0,
       "releases": 0,
       "languages": {
@@ -1477,7 +1477,6 @@
         0,
         0,
         0,
-        0,
         24,
         0,
         0,
@@ -1487,6 +1486,7 @@
         119,
         39,
         8,
+        0,
         0,
         0,
         0,
@@ -1529,7 +1529,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1561,6 +1560,7 @@
         0,
         2,
         1,
+        0,
         0,
         0,
         0,
